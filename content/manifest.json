@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T03:33:56.032Z",
+  "generatedAt": "2026-12-30T04:01:04.424Z",
   "appUpdate": {
-    "latestVersionCode": 9,
-    "latestVersionName": "1.6.1",
+    "latestVersionCode": 10,
+    "latestVersionName": "1.7.0",
     "minRequiredVersionCode": 1,
     "recommendedVersionCode": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
@@ -12,6 +12,7 @@
   "cityCount": 5,
   "chapterCount": 45,
   "puzzleCount": 225,
+  "dailyPackCount": 2,
   "chapters": [
     {
       "number": 1,
@@ -564,6 +565,26 @@
       "artPath": "art/city05.webp",
       "artSha256": "d00742e720435132f68068e694053f943fd6a6c0b329e761de1bed4b6ca059af",
       "artBytes": 39586
+    }
+  ],
+  "dailyPacks": [
+    {
+      "month": "2026-12",
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "count": 6,
+      "jsonPath": "daily/2026-12.json",
+      "jsonSha256": "31ea7b223170bde6cf82eb40c0191dd7881e6a1e1ed34c758111e5ba500e6d6d",
+      "jsonBytes": 96875
+    },
+    {
+      "month": "2027-01",
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "count": 25,
+      "jsonPath": "daily/2027-01.json",
+      "jsonSha256": "5465bd04d8975d261fb5c1d79db47af25cbc83ef9caf1e7008652382a4c8471b",
+      "jsonBytes": 369420
     }
   ]
 }
