@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T03:21:25.776Z",
+  "generatedAt": "2026-12-30T03:33:56.032Z",
+  "appUpdate": {
+    "latestVersionCode": 9,
+    "latestVersionName": "1.6.1",
+    "minRequiredVersionCode": 1,
+    "recommendedVersionCode": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
+  },
   "cityCount": 5,
   "chapterCount": 45,
   "puzzleCount": 225,
