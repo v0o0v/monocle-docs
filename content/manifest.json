@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T04:50:20.468Z",
+  "generatedAt": "2026-12-30T09:00:03.964Z",
   "appUpdate": {
-    "latestVersionCode": 12,
-    "latestVersionName": "1.8.1",
+    "latestVersionCode": 13,
+    "latestVersionName": "1.8.2",
     "minRequiredVersionCode": 1,
     "recommendedVersionCode": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
@@ -501,11 +501,11 @@
     },
     {
       "number": 45,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 3,
       "jsonPath": "chapters/ch45.json",
-      "jsonSha256": "9d10745aa2030d4d6d0a965fc89c7feabecf173fea84a106768cdb9cabdf9215",
-      "jsonBytes": 104128,
+      "jsonSha256": "d6ee6de0b8898a2dfd0d4e47ced0afecec4812638914b201aa6218c284d48aad",
+      "jsonBytes": 104136,
       "artPath": "art/ch45.webp",
       "artSha256": "d00cf37089e44a9f0d11ae48cfe8f8f2a80df456b4e2daf610a58c351135dd26",
       "artBytes": 55206
