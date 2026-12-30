@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "contentSchemaVersion": 2,
-  "generatedAt": "2026-12-29T18:49:50.623Z",
-  "cityCount": 4,
-  "chapterCount": 40,
-  "puzzleCount": 200,
+  "contentSchemaVersion": 3,
+  "generatedAt": "2026-12-30T03:21:25.776Z",
+  "cityCount": 5,
+  "chapterCount": 45,
+  "puzzleCount": 225,
   "chapters": [
     {
       "number": 1,
@@ -118,11 +118,11 @@
     },
     {
       "number": 11,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch11.json",
-      "jsonSha256": "1e47827e7a2da20d4e49ae5f8febced061d696eaa94e7731335ede999c0ce188",
-      "jsonBytes": 193504,
+      "jsonSha256": "8a1c7bd2f3610b7d7ed93a1497ae4e9377629bf636e8da51878fd14b97259926",
+      "jsonBytes": 143698,
       "artPath": "art/ch11.webp",
       "artSha256": "607f784bde83132646c560680f5eedb1124db92aaf7abd144f1e6d7b80805936",
       "artBytes": 36052
@@ -140,11 +140,11 @@
     },
     {
       "number": 13,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch13.json",
-      "jsonSha256": "9ebc3d2f6fd18b56d835309e7bd2d2e732762184b22157cd9690322c1326c30e",
-      "jsonBytes": 287041,
+      "jsonSha256": "36f968aaa39041f9fd54fac2ef270db817aabd1ff7ae95284051cf799a80627d",
+      "jsonBytes": 175010,
       "artPath": "art/ch13.webp",
       "artSha256": "4083a0f89f3fc7f13548ad7c7f28517b5580ee16df923347a33a29c1faca81a8",
       "artBytes": 34980
@@ -173,11 +173,11 @@
     },
     {
       "number": 16,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch16.json",
-      "jsonSha256": "762081fdd3ee4e930aee030a2c90f9ddba963ce1ce53c9ae8d1f92ac2683246f",
-      "jsonBytes": 121610,
+      "jsonSha256": "37165242f2d991ebab50d4037808510a19cc6cb218caf778cdfdaaf5646cc466",
+      "jsonBytes": 99981,
       "artPath": "art/ch16.webp",
       "artSha256": "957f323282b60fb682b30479b003a27c194dc08602a80f84aa845d1b6454f140",
       "artBytes": 34416
@@ -206,11 +206,11 @@
     },
     {
       "number": 19,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch19.json",
-      "jsonSha256": "287024cc4447d5a6d3bd573ace06eec8b6f0fe99ce0974ef694ef2d3348e8d13",
-      "jsonBytes": 143150,
+      "jsonSha256": "4a454ce5fadbd08596524a340b599bda62de3035bac6371e282c8dfc102a8e39",
+      "jsonBytes": 141061,
       "artPath": "art/ch19.webp",
       "artSha256": "d36a112a5c23c14e46ce57eb66665f953af9d6c699b8f8298f0d669c3bc3029f",
       "artBytes": 43228
@@ -228,11 +228,11 @@
     },
     {
       "number": 21,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch21.json",
-      "jsonSha256": "fb519f3a2fe8c0b95c449821bb33334887e5c93b22521dd1424c8cbf683bed77",
-      "jsonBytes": 304237,
+      "jsonSha256": "9d035e48e631693db775d0533e01a71d1c8a6cd85379c0f1647338cd52b5aea9",
+      "jsonBytes": 144214,
       "artPath": "art/ch21.webp",
       "artSha256": "7da4129cf40a182496bc502003c7ec49447a48ee1b2df3eb10cf5ada3c96761e",
       "artBytes": 42142
@@ -261,11 +261,11 @@
     },
     {
       "number": 24,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch24.json",
-      "jsonSha256": "13d4abc0aec061ad6c3b910f93a492a0bc2608731529d41a68e9cb4bad001c43",
-      "jsonBytes": 234585,
+      "jsonSha256": "56a66f021a012a01a018b2cd069587a6dde08fcaf6cb44754ddb2e47a4c661fc",
+      "jsonBytes": 124782,
       "artPath": "art/ch24.webp",
       "artSha256": "3a4d307d5c1e3315efb1cdb0a89ea09c32984ce8b8d4d006a0a12fc301419583",
       "artBytes": 36218
@@ -294,11 +294,11 @@
     },
     {
       "number": 27,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch27.json",
-      "jsonSha256": "3e483e6ada64eba39cbb5e5e881a66b9c90bdb6148f1334714aa54a7429dc4c7",
-      "jsonBytes": 152597,
+      "jsonSha256": "9234c04cad419879eedbaf5eeb777366bbda48f911ba676cc375c3ff29ef0ab6",
+      "jsonBytes": 114099,
       "artPath": "art/ch27.webp",
       "artSha256": "aa3965dddee90a57e67e8d1c024481d906d92f5b0e390867f3f66d5c8edebd8c",
       "artBytes": 43410
@@ -327,11 +327,11 @@
     },
     {
       "number": 30,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch30.json",
-      "jsonSha256": "a08799258a88f67eac3c98dc9f33604ba7b2708743edf8ff59fcd6c75cff7de8",
-      "jsonBytes": 218693,
+      "jsonSha256": "f3cf107ade89e2254ee19dcde9f91e83d930667c08e29dd3b104c58455325d76",
+      "jsonBytes": 145317,
       "artPath": "art/ch30.webp",
       "artSha256": "80f1a5b24cd90edb3986a0779c5528d65e1aad380219deeafd4e0f500db24825",
       "artBytes": 39564
@@ -349,11 +349,11 @@
     },
     {
       "number": 32,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch32.json",
-      "jsonSha256": "793e5141363ab1aa8f5356017069c729a3e5eb7a40b6468fcdd06999f2b50138",
-      "jsonBytes": 181064,
+      "jsonSha256": "4cd8e74ed80491429ac3b04ff5f8f1b0ea6a0cfc794bfffe52b49756b05232e7",
+      "jsonBytes": 139445,
       "artPath": "art/ch32.webp",
       "artSha256": "b656f40ac3b8a6a25f829be93375f57c72a3c966a0d255c9b259e99cfadc7042",
       "artBytes": 37612
@@ -382,11 +382,11 @@
     },
     {
       "number": 35,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch35.json",
-      "jsonSha256": "7efcd66ebac6b3d04f276616a1564075e5a93d6880fd538c8a1896a265ba470a",
-      "jsonBytes": 204480,
+      "jsonSha256": "8f60f65fb802c51401488a5b340c6fe358f1a1cf258aa78ef131f37dff0596ee",
+      "jsonBytes": 116240,
       "artPath": "art/ch35.webp",
       "artSha256": "f0de7e768daa16d27e9d9c04573d927170a95ba84dc88d9cbc13db6e3d71211c",
       "artBytes": 41322
@@ -404,11 +404,11 @@
     },
     {
       "number": 37,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch37.json",
-      "jsonSha256": "7882b4c4d3fdec1384b95a68ba9dc5dcdf3730952a04fdfe3ac91eac2d66f956",
-      "jsonBytes": 181136,
+      "jsonSha256": "4cb86f39c645a06760bbf69f24b6d85e7609c546779903003264e3816ecd70a3",
+      "jsonBytes": 101045,
       "artPath": "art/ch37.webp",
       "artSha256": "bd4398ab240ab9294aa58065439a326fd7314321751af26c9fc3f7206f8c513e",
       "artBytes": 30502
@@ -437,14 +437,69 @@
     },
     {
       "number": 40,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 1,
       "jsonPath": "chapters/ch40.json",
-      "jsonSha256": "b9365d4cb1c1d9c44373fa071355909c8a2d77591daaece0c4d6528f271a6795",
-      "jsonBytes": 192895,
+      "jsonSha256": "11b65cc189a7c0d7854727740ef5366039abbf32fa7acf0f3fd36554d376b284",
+      "jsonBytes": 135765,
       "artPath": "art/ch40.webp",
       "artSha256": "c26868874e29ea481e24633436fb432d228215e74e1682cdad1587e097b6e757",
       "artBytes": 24240
+    },
+    {
+      "number": 41,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch41.json",
+      "jsonSha256": "3a2e29a31251c12759c9b216706d918fbc552d50d9a2523301e87bed400c2501",
+      "jsonBytes": 84081,
+      "artPath": "art/ch41.webp",
+      "artSha256": "2bbf69ac96952d56148e6f2362abedd562a3678d74ffc0c43554a9796a08a8c0",
+      "artBytes": 45676
+    },
+    {
+      "number": 42,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch42.json",
+      "jsonSha256": "9f7b65bfe57d5baa908c18b4a62432b817bb240fda84eb48596a63f2957b66cd",
+      "jsonBytes": 120468,
+      "artPath": "art/ch42.webp",
+      "artSha256": "f70e4acf693e54382f492aa70841b0f10c8c6f8ff1bacbee188d6ff8badf78c2",
+      "artBytes": 41490
+    },
+    {
+      "number": 43,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch43.json",
+      "jsonSha256": "a447cc5af519e0984309536229da3005fb3b2a280cdc4bb7dd99820b32f65da5",
+      "jsonBytes": 74140,
+      "artPath": "art/ch43.webp",
+      "artSha256": "457de24a8986770e0f5742eaabea9bcfc7682be7727d33825bca390ed291f15b",
+      "artBytes": 45042
+    },
+    {
+      "number": 44,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch44.json",
+      "jsonSha256": "8d4af7fd3f2e30989fd4b7edbf4daa0ea17ba95c0536065b3fb071c877ab7a3a",
+      "jsonBytes": 79416,
+      "artPath": "art/ch44.webp",
+      "artSha256": "b7d622d48ee43955f79c58f052eeefd2a3396e870f665c210c46eb92880aa769",
+      "artBytes": 47680
+    },
+    {
+      "number": 45,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch45.json",
+      "jsonSha256": "9d10745aa2030d4d6d0a965fc89c7feabecf173fea84a106768cdb9cabdf9215",
+      "jsonBytes": 104128,
+      "artPath": "art/ch45.webp",
+      "artSha256": "d00cf37089e44a9f0d11ae48cfe8f8f2a80df456b4e2daf610a58c351135dd26",
+      "artBytes": 55206
     }
   ],
   "cities": [
@@ -491,6 +546,17 @@
       "artPath": "art/city04.webp",
       "artSha256": "d0f4b75ba33e1b201c8e7e61f4e7dfbb48ee8ab58086137e9707b02d25cd0fbb",
       "artBytes": 37884
+    },
+    {
+      "number": 5,
+      "rev": 1,
+      "minSchemaVersion": 2,
+      "jsonPath": "cities/city05.json",
+      "jsonSha256": "3f621d54b0c5ab96ed6a465b5c568f7cbc61689153695c7b686fc1861221ebed",
+      "jsonBytes": 704,
+      "artPath": "art/city05.webp",
+      "artSha256": "d00742e720435132f68068e694053f943fd6a6c0b329e761de1bed4b6ca059af",
+      "artBytes": 39586
     }
   ]
 }
