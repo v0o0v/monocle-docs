@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T04:01:04.424Z",
+  "generatedAt": "2026-12-30T04:31:14.315Z",
   "appUpdate": {
-    "latestVersionCode": 10,
-    "latestVersionName": "1.7.0",
+    "latestVersionCode": 11,
+    "latestVersionName": "1.8.0",
     "minRequiredVersionCode": 1,
     "recommendedVersionCode": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
@@ -12,7 +12,8 @@
   "cityCount": 5,
   "chapterCount": 45,
   "puzzleCount": 225,
-  "dailyPackCount": 2,
+  "dailyDeckPackCount": 2,
+  "dailyDeckPuzzleCount": 60,
   "chapters": [
     {
       "number": 1,
@@ -567,24 +568,26 @@
       "artBytes": 39586
     }
   ],
-  "dailyPacks": [
+  "dailyDeckPacks": [
     {
-      "month": "2026-12",
+      "packId": "pack-01",
+      "startSeq": 1,
       "rev": 1,
       "minSchemaVersion": 3,
-      "count": 6,
-      "jsonPath": "daily/2026-12.json",
-      "jsonSha256": "31ea7b223170bde6cf82eb40c0191dd7881e6a1e1ed34c758111e5ba500e6d6d",
-      "jsonBytes": 96875
+      "count": 30,
+      "jsonPath": "daily/pack-01.json",
+      "jsonSha256": "4a4a3464ad812639cef301a5225d0b5855771c27f3b9eee757e1c8b10a067b1c",
+      "jsonBytes": 456668
     },
     {
-      "month": "2027-01",
+      "packId": "pack-02",
+      "startSeq": 31,
       "rev": 1,
       "minSchemaVersion": 3,
-      "count": 25,
-      "jsonPath": "daily/2027-01.json",
-      "jsonSha256": "5465bd04d8975d261fb5c1d79db47af25cbc83ef9caf1e7008652382a4c8471b",
-      "jsonBytes": 369420
+      "count": 30,
+      "jsonPath": "daily/pack-02.json",
+      "jsonSha256": "7bbdda87792fe2b87619cb5c443cb6f531f8a3a2bf0206a8d9378556206eaa55",
+      "jsonBytes": 510004
     }
   ]
 }
