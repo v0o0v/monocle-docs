@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T04:31:14.315Z",
+  "generatedAt": "2026-12-30T04:41:55.425Z",
   "appUpdate": {
     "latestVersionCode": 11,
     "latestVersionName": "1.8.0",
@@ -12,8 +12,8 @@
   "cityCount": 5,
   "chapterCount": 45,
   "puzzleCount": 225,
-  "dailyDeckPackCount": 2,
-  "dailyDeckPuzzleCount": 60,
+  "dailyDeckPackCount": 4,
+  "dailyDeckPuzzleCount": 110,
   "chapters": [
     {
       "number": 1,
@@ -588,6 +588,26 @@
       "jsonPath": "daily/pack-02.json",
       "jsonSha256": "7bbdda87792fe2b87619cb5c443cb6f531f8a3a2bf0206a8d9378556206eaa55",
       "jsonBytes": 510004
+    },
+    {
+      "packId": "pack-03",
+      "startSeq": 61,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "count": 30,
+      "jsonPath": "daily/pack-03.json",
+      "jsonSha256": "a9204c0f3a288a6a7a4f7b7992a07db82b0a2f58b0698a22421563a024564784",
+      "jsonBytes": 569612
+    },
+    {
+      "packId": "pack-04",
+      "startSeq": 91,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "count": 20,
+      "jsonPath": "daily/pack-04.json",
+      "jsonSha256": "364a776de6e926affe208353ecb9e20705a5e3047589c759ed070193ab8a8d4f",
+      "jsonBytes": 379156
     }
   ]
 }
