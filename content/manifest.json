@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2027-01-02T16:35:18.681Z",
+  "generatedAt": "2027-01-02T16:49:43.389Z",
   "appUpdate": {
     "latestVersionCode": 13,
     "latestVersionName": "1.8.2",
@@ -14,6 +14,7 @@
   "puzzleCount": 400,
   "dailyDeckPackCount": 4,
   "dailyDeckPuzzleCount": 110,
+  "worldMapSheetCount": 2,
   "chapters": [
     {
       "number": 1,
@@ -902,8 +903,8 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city01.json",
-      "jsonSha256": "58e24187ded8437540b545d2403a80badb3c824707008cc4841f95342bee1ec0",
-      "jsonBytes": 38462,
+      "jsonSha256": "5c3b2c87b226d1617a1da027640b29a3f9b203ec3e1e05cd6632c0af1bd84c4d",
+      "jsonBytes": 38511,
       "artPath": "art/city01.webp",
       "artSha256": "1827474a17bb562372e09a0655edd250cf23ce6f3814904d310e7471ac5e2e37",
       "artBytes": 41932
@@ -913,8 +914,8 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city02.json",
-      "jsonSha256": "e94810c2a6f3d6c71ac191801a8a360909a8d6a34d61990ea9d3eae715941983",
-      "jsonBytes": 35558,
+      "jsonSha256": "d605a7d370f0993cf39ab6a82032454d42e4931c777e6031c608d4eb8deea2d4",
+      "jsonBytes": 35607,
       "artPath": "art/city02.webp",
       "artSha256": "a1e71ccb875eff11d6b64fa5a76939666aa211e50eb8949386f025fca3d2cfe7",
       "artBytes": 37812
@@ -924,8 +925,8 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city03.json",
-      "jsonSha256": "6f2f323105a54fd59b6efb774f708dc0dcc41c474896b7b916a553060d8002d6",
-      "jsonBytes": 28311,
+      "jsonSha256": "5aaa55c6b5df4582d8eabc363550ff52e5eb7400dd4a9393e5dee07f63175489",
+      "jsonBytes": 28360,
       "artPath": "art/city03.webp",
       "artSha256": "46ad84e7ef50dec522f63d9a9606c67daf3fe328b6e0c43f8b590e8562e722eb",
       "artBytes": 35844
@@ -935,8 +936,8 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city04.json",
-      "jsonSha256": "05881b762dfe0ab9fe8a6aed7bfa6f6e762ed87b0c3d224826f7471ee8eb8b52",
-      "jsonBytes": 37906,
+      "jsonSha256": "d5b378cf89ace07a5007e1775f26a9bb4680039bfe1e997138f0ae28f9cbd635",
+      "jsonBytes": 37955,
       "artPath": "art/city04.webp",
       "artSha256": "d0f4b75ba33e1b201c8e7e61f4e7dfbb48ee8ab58086137e9707b02d25cd0fbb",
       "artBytes": 37884
@@ -946,8 +947,8 @@
       "rev": 2,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city05.json",
-      "jsonSha256": "5e03fa397ca0d47278f3f15f57e403961bfc3241328e9a91f98f0c275e7890af",
-      "jsonBytes": 112549,
+      "jsonSha256": "33fcfb5b0dfb6e40da55de53b57111178212112a060f84990b861b47ab1c9a04",
+      "jsonBytes": 112598,
       "artPath": "art/city05.webp",
       "artSha256": "d00742e720435132f68068e694053f943fd6a6c0b329e761de1bed4b6ca059af",
       "artBytes": 39586
@@ -957,8 +958,8 @@
       "rev": 2,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city06.json",
-      "jsonSha256": "27b42c37a954e99a146fc6bcd14dfa68dda6f43896bbb313e90411ff0e9e1cbf",
-      "jsonBytes": 19609,
+      "jsonSha256": "182f7494f848d2a14abdcbd30add937115f6777851364bb7d0fb171fa45f5522",
+      "jsonBytes": 19658,
       "artPath": "art/city06.webp",
       "artSha256": "890e90d037395b9a18ec689435d51bc84de5b8a3208a2d0db00f25552746af89",
       "artBytes": 74978
@@ -968,8 +969,8 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city07.json",
-      "jsonSha256": "11a79b83a721fdfb6aef1d1bfa27e512020d910cb0cf76732b6f01ff0437a988",
-      "jsonBytes": 30795,
+      "jsonSha256": "f92c57080c2c8ea939c771017976985055fa9a0aa6dc736b8b0ead1ddf321404",
+      "jsonBytes": 30844,
       "artPath": "art/city07.webp",
       "artSha256": "dbba964fa9a15a53f952b583f760009beb08b0c8cde6fec6fea324b2f7ff0a34",
       "artBytes": 50188
@@ -979,11 +980,45 @@
       "rev": 1,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city08.json",
-      "jsonSha256": "6b56861f669037dee556f52738944d01df76faa8e19050009916961acb333d10",
-      "jsonBytes": 27663,
+      "jsonSha256": "2338ab38910a6a98f3ec9db63790e7852314db202bebb3e14b2128dab0d55821",
+      "jsonBytes": 27712,
       "artPath": "art/city08.webp",
       "artSha256": "72817bdc6cbdf1d1c987678b16fa5a6a9eb89b8f5ffc2e3360a6ffee945b4645",
       "artBytes": 58232
+    }
+  ],
+  "worldMapSheets": [
+    {
+      "id": "sheet-01",
+      "number": 1,
+      "roman": "I",
+      "rev": 1,
+      "minSchemaVersion": 2,
+      "cityStart": 1,
+      "cityEnd": 4,
+      "title": {
+        "ko": "제1권역 · 북해와 내륙 공방",
+        "en": "Chart I · Inland & Northern Seas"
+      },
+      "artPath": "art/atlas-01.webp",
+      "artSha256": "b851167b50c28b7b350b0f959e44cdd394a4d442ec274ec86d563e245994c3bd",
+      "artBytes": 184544
+    },
+    {
+      "id": "sheet-02",
+      "number": 2,
+      "roman": "II",
+      "rev": 1,
+      "minSchemaVersion": 2,
+      "cityStart": 5,
+      "cityEnd": 8,
+      "title": {
+        "ko": "제2권역 · 사막, 천공과 심연",
+        "en": "Chart II · Sands, Sky & Depths"
+      },
+      "artPath": "art/atlas-02.webp",
+      "artSha256": "323fc3dbf9370763bbaa99bc42346ff7dfa8eed54f197c9c67d862a3a07317c7",
+      "artBytes": 191890
     }
   ],
   "dailyDeckPacks": [
