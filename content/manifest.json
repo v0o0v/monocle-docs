@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2026-12-30T09:00:03.964Z",
+  "generatedAt": "2027-01-02T07:33:40.224Z",
   "appUpdate": {
     "latestVersionCode": 13,
     "latestVersionName": "1.8.2",
@@ -10,8 +10,8 @@
     "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
   },
   "cityCount": 5,
-  "chapterCount": 45,
-  "puzzleCount": 225,
+  "chapterCount": 48,
+  "puzzleCount": 240,
   "dailyDeckPackCount": 4,
   "dailyDeckPuzzleCount": 110,
   "chapters": [
@@ -504,11 +504,44 @@
       "rev": 2,
       "minSchemaVersion": 3,
       "jsonPath": "chapters/ch45.json",
-      "jsonSha256": "d6ee6de0b8898a2dfd0d4e47ced0afecec4812638914b201aa6218c284d48aad",
-      "jsonBytes": 104136,
+      "jsonSha256": "b19b9d67105c82bf6a6cb6627b9d408da476567e9d0a0ce726b7d329cc59dd61",
+      "jsonBytes": 104146,
       "artPath": "art/ch45.webp",
       "artSha256": "d00cf37089e44a9f0d11ae48cfe8f8f2a80df456b4e2daf610a58c351135dd26",
       "artBytes": 55206
+    },
+    {
+      "number": 46,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch46.json",
+      "jsonSha256": "64289c8840013a1cbe021ee028fe8a1b3a110f31348652d2c38092b3b1520fd8",
+      "jsonBytes": 74846,
+      "artPath": "art/ch46.webp",
+      "artSha256": "97e4be970aaf0311771ca3ce0956531f07cc06c84fd00247bc1a64edfcc25965",
+      "artBytes": 67660
+    },
+    {
+      "number": 47,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch47.json",
+      "jsonSha256": "7f7990c747ff9154f89389adbb59a000b402057c3deaaa5c7c44bba58af2cb64",
+      "jsonBytes": 125247,
+      "artPath": "art/ch47.webp",
+      "artSha256": "36d8ac5d70358481edf422cf32c226a975bbd1cbafb3b297a5e6cf3af09bf087",
+      "artBytes": 60596
+    },
+    {
+      "number": 48,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch48.json",
+      "jsonSha256": "13153c5081332a3e9fa4b96a6b6652d862c2ee1f3fcb35fb352363e0d83e5cd7",
+      "jsonBytes": 89121,
+      "artPath": "art/ch48.webp",
+      "artSha256": "9eed0c55f91087db077cf6a1febd75431ae54a4ad5c3d045e1b7020cc7aa5b8d",
+      "artBytes": 63142
     }
   ],
   "cities": [
