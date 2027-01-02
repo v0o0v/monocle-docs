@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentSchemaVersion": 3,
-  "generatedAt": "2027-01-02T16:49:43.389Z",
+  "generatedAt": "2027-01-02T17:13:26.495Z",
   "appUpdate": {
     "latestVersionCode": 13,
     "latestVersionName": "1.8.2",
@@ -9,12 +9,12 @@
     "recommendedVersionCode": null,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.oe.monoclepuzzle"
   },
-  "cityCount": 8,
-  "chapterCount": 80,
-  "puzzleCount": 400,
+  "cityCount": 9,
+  "chapterCount": 90,
+  "puzzleCount": 450,
   "dailyDeckPackCount": 4,
   "dailyDeckPuzzleCount": 110,
-  "worldMapSheetCount": 2,
+  "worldMapSheetCount": 3,
   "chapters": [
     {
       "number": 1,
@@ -895,6 +895,116 @@
       "artPath": "art/ch80.webp",
       "artSha256": "461e597d9db5f058a6268efc6ed29eba408edb72b27f9409eedf7d824b760aac",
       "artBytes": 47064
+    },
+    {
+      "number": 81,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch81.json",
+      "jsonSha256": "4926232eeda43a713579f6b2ced6df25bd5c99b6fe18d2604abf3aa2a9511105",
+      "jsonBytes": 129718,
+      "artPath": "art/ch81.webp",
+      "artSha256": "5ca7ea4ce605310695f636dde80ea82f6cf79786eef1360c8a6967e9bcfad29d",
+      "artBytes": 53898
+    },
+    {
+      "number": 82,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch82.json",
+      "jsonSha256": "eea52eed94e653d7904d88d928da82dcdef011d35593f9226d4cf5d692612285",
+      "jsonBytes": 143370,
+      "artPath": "art/ch82.webp",
+      "artSha256": "53f08d09fab40d3883b71626da14e28628cf8e8494536e331dd9382d833c77bd",
+      "artBytes": 53120
+    },
+    {
+      "number": 83,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch83.json",
+      "jsonSha256": "a97445b2275b390c5341be29417603cc6540016dbf651eff2915c8decb584aa5",
+      "jsonBytes": 87580,
+      "artPath": "art/ch83.webp",
+      "artSha256": "b5575a01d678f8a0bbc6c295294eb2735c913ffbd3e04c7d7147fb32ac36168c",
+      "artBytes": 49844
+    },
+    {
+      "number": 84,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch84.json",
+      "jsonSha256": "9efa457792f523f417bf5fbc71352d848cb5f56a7e18d1cdec6feb0b47ae3af0",
+      "jsonBytes": 94703,
+      "artPath": "art/ch84.webp",
+      "artSha256": "cac16e4c768802ad7d10d4f25e09bc87aabc6e41aaf4f4551a2de5cb58512348",
+      "artBytes": 43504
+    },
+    {
+      "number": 85,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch85.json",
+      "jsonSha256": "55420f1e0c41125e66d97478c2f0bfd9b526b0c4deb642261f3847294aff6091",
+      "jsonBytes": 156791,
+      "artPath": "art/ch85.webp",
+      "artSha256": "247132a14e01349a7784a5f0120e3cc4ca1f70e0e989e80c5acc746b8d393b52",
+      "artBytes": 49068
+    },
+    {
+      "number": 86,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch86.json",
+      "jsonSha256": "5f1a3b4b9a6623909641188fe9c0fc188a8afb3463b299ff79fa904c7669da89",
+      "jsonBytes": 92142,
+      "artPath": "art/ch86.webp",
+      "artSha256": "f3f5a12d4fc9ce624d4bda89c6684a10f7ade097f73fed116a14f99e36df33cd",
+      "artBytes": 63620
+    },
+    {
+      "number": 87,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch87.json",
+      "jsonSha256": "4e74d87897c04b5fd552486f939682f23e8dd10afdb0fd7c815eb09a3bff266e",
+      "jsonBytes": 110672,
+      "artPath": "art/ch87.webp",
+      "artSha256": "ba8e5148ca422aa259849cce0614974d95a2e1f7c31a4e4b0ad80292ffd076dd",
+      "artBytes": 46658
+    },
+    {
+      "number": 88,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch88.json",
+      "jsonSha256": "0d3212284e35afa1af4b3b70b9332321b63fe03c7c2e14f0c7ad89a884bcd279",
+      "jsonBytes": 140187,
+      "artPath": "art/ch88.webp",
+      "artSha256": "cde981f6d758eeea52777c3e2586611c295df8b7c56194f829f2241121298ce2",
+      "artBytes": 55506
+    },
+    {
+      "number": 89,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch89.json",
+      "jsonSha256": "f3a5ede2c2858f31473a633ac44a394be9fde07d851849148e7884154473d9df",
+      "jsonBytes": 126819,
+      "artPath": "art/ch89.webp",
+      "artSha256": "4cbc893895dae0d4e7112ee1f55ce31f3d85b3bfe662fd70c3d768f7ba34ab51",
+      "artBytes": 52478
+    },
+    {
+      "number": 90,
+      "rev": 1,
+      "minSchemaVersion": 3,
+      "jsonPath": "chapters/ch90.json",
+      "jsonSha256": "887216a3b7531344c50fb458347d5d11083dbf00292f7470d4870def04cf0741",
+      "jsonBytes": 190657,
+      "artPath": "art/ch90.webp",
+      "artSha256": "65777ba3d9fa7048134748a41ede364745b392a5896efc0ac3c73b749d6649e8",
+      "artBytes": 55134
     }
   ],
   "cities": [
@@ -977,14 +1087,25 @@
     },
     {
       "number": 8,
-      "rev": 1,
+      "rev": 2,
       "minSchemaVersion": 2,
       "jsonPath": "cities/city08.json",
-      "jsonSha256": "2338ab38910a6a98f3ec9db63790e7852314db202bebb3e14b2128dab0d55821",
-      "jsonBytes": 27712,
+      "jsonSha256": "77cf5202407ea48539ae5e16ca6b25eb7689193d5144c47f2c290caab2f05977",
+      "jsonBytes": 27724,
       "artPath": "art/city08.webp",
       "artSha256": "72817bdc6cbdf1d1c987678b16fa5a6a9eb89b8f5ffc2e3360a6ffee945b4645",
       "artBytes": 58232
+    },
+    {
+      "number": 9,
+      "rev": 1,
+      "minSchemaVersion": 2,
+      "jsonPath": "cities/city09.json",
+      "jsonSha256": "c64c43f336e16849f0738951853c5c9d90fc7d29f6b066f00c73325c9dc291e2",
+      "jsonBytes": 44298,
+      "artPath": "art/city09.webp",
+      "artSha256": "9e0c296f60e9dba4645641a4f11232d00ae57c9c7646358a25272f455c7399cd",
+      "artBytes": 49272
     }
   ],
   "worldMapSheets": [
@@ -1019,6 +1140,22 @@
       "artPath": "art/atlas-02.webp",
       "artSha256": "323fc3dbf9370763bbaa99bc42346ff7dfa8eed54f197c9c67d862a3a07317c7",
       "artBytes": 191890
+    },
+    {
+      "id": "sheet-03",
+      "number": 3,
+      "roman": "III",
+      "rev": 1,
+      "minSchemaVersion": 2,
+      "cityStart": 9,
+      "cityEnd": 12,
+      "title": {
+        "ko": "제3권역 · 고목과 미지의 대륙",
+        "en": "Chart III · Ancient Canopies & Beyond"
+      },
+      "artPath": "art/atlas-03.webp",
+      "artSha256": "82c49cf0eb8cfb899c55da52a7075fefa57c1237c456671b168fd8ffbb10ae2d",
+      "artBytes": 177804
     }
   ],
   "dailyDeckPacks": [
